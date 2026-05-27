@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HealthTrack" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#377AFF</item>
+        <item name="colorPrimaryVariant">#2F6FE0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorAccent">#377AFF</item>
+        <item name="android:colorBackground">#010101</item>
+        <item name="colorSurface">#171719</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#CFCFD6</item>
+        <item name="android:textColorHint">#8A8A93</item>
+        <item name="android:statusBarColor">#010101</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#171719</item>
+        <item name="colorControlNormal">#377AFF</item>
+        <item name="htBgMain">#010101</item>
+        <item name="htBgSurface">#171719</item>
+        <item name="htBgInput">#1C1C1F</item>
+        <item name="htBgCard">#202024</item>
+        <item name="htTextPrimary">#FFFFFF</item>
+        <item name="htTextSecondary">#CFCFD6</item>
+        <item name="htTextMuted">#8A8A93</item>
+        <item name="htBorder">#2A2A2E</item>
+        <item name="htDivider">#232326</item>
+        <item name="htSuccess">#22C55E</item>
+        <item name="htWarning">#FACC15</item>
+        <item name="htDanger">#EF4444</item>
+    </style>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/htBgMain"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/light_primary"
+            android:background="@drawable/bg_back_btn"
+            android:padding="8dp"
+            android:contentDescription="Regresar"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crear cuenta"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="?attr/htTextPrimary"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mismos datos que la app de escritorio"
+            android:textSize="14sp"
+            android:textColor="?attr/htTextMuted"
+            android:layout_marginBottom="24dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Rol" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgRol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton android:id="@+id/rbPaciente" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Paciente" android:checked="true" android:textColor="?attr/htTextPrimary" />
+            <RadioButton android:id="@+id/rbFamiliar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Familiar" android:textColor="?attr/htTextPrimary" />
+        </RadioGroup>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nombre completo" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+        <EditText android:id="@+id/etNombre" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="textPersonName" android:hint="Carlos Ruiz" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:id="@+id/boxPaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edad" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+            <EditText android:id="@+id/etEdad" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="number" android:hint="35" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sexo" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+            <Spinner android:id="@+id/spSexo" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="12dp" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estatura (cm)" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+            <EditText android:id="@+id/etEstatura" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="numberDecimal" android:hint="170" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Condicion" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+            <Spinner android:id="@+id/spCondicion" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="12dp" android:layout_marginBottom="16dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ciudad" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+        <EditText android:id="@+id/etCiudad" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="textCapWords" android:hint="Celaya" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Correo electronico" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+        <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="textEmailAddress" android:hint="ejemplo@correo.com" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contrasena" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+        <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="textPassword" android:hint="Minimo 6 caracteres" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Confirmar contrasena" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+        <EditText android:id="@+id/etConfirmar" android:layout_width="match_parent" android:layout_height="56dp" android:background="@drawable/bg_input" android:paddingHorizontal="16dp" android:inputType="textPassword" android:hint="Repite tu contrasena" android:textSize="16sp" android:textColor="?attr/htTextPrimary" android:textColorHint="?attr/htTextMuted" android:layout_marginBottom="18dp" />
+
+        <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="@color/light_danger" android:gravity="center" android:layout_marginBottom="16dp" android:visibility="gone" />
+
+        <Button android:id="@+id/btnRegistrar" android:layout_width="match_parent" android:layout_height="56dp" android:text="Crear cuenta" android:textSize="17sp" android:textStyle="bold" android:textColor="@color/white" android:backgroundTint="@color/light_primary" />
+    </LinearLayout>
+</ScrollView>

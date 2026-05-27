@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/htBgMain">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/light_primary"
+            android:background="@drawable/bg_back_btn"
+            android:padding="8dp"
+            android:contentDescription="Regresar"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_title" android:textSize="26sp" android:textStyle="bold" android:textColor="?attr/htTextPrimary" android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_card"
+            android:padding="24dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvIniciales"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:text="HT"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:background="@drawable/bg_avatar"
+                android:layout_marginBottom="14dp" />
+
+            <TextView android:id="@+id/tvEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="usuario@correo.com" android:textSize="15sp" android:textColor="?attr/htTextPrimary" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paciente" android:textSize="13sp" android:textColor="?attr/htTextMuted" android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/tvCodigoPaciente" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clave: -" android:textSize="13sp" android:textColor="@color/light_primary" android:textStyle="bold" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/tvDatosPaciente" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="?attr/htTextSecondary" android:gravity="center" android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnEditarPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/edit_profile"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:backgroundTint="@color/light_primary"
+            android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_title" android:textSize="11sp" android:textColor="?attr/htTextMuted" android:layout_marginBottom="8dp" android:layout_marginStart="4dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:layout_marginBottom="16dp">
+
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?attr/htDivider" android:layout_marginHorizontal="16dp" />
+
+            <LinearLayout android:id="@+id/rowTema" android:layout_width="match_parent" android:layout_height="56dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_moon" android:tint="@color/light_primary" android:contentDescription="Tema" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/theme_label" android:textSize="15sp" android:textColor="?attr/htTextPrimary" android:layout_marginStart="12dp" />
+                <TextView android:id="@+id/tvTema" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Claro" android:textSize="14sp" android:textColor="?attr/htTextMuted" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_title" android:textSize="11sp" android:textColor="?attr/htTextMuted" android:layout_marginBottom="8dp" android:layout_marginStart="4dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:layout_marginBottom="24dp">
+            <LinearLayout android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="56dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_logout" android:tint="@color/light_danger" android:contentDescription="Cerrar sesion" />
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/logout_label" android:textSize="15sp" android:textColor="@color/light_danger" android:layout_marginStart="12dp" />
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" android:tint="@color/light_danger" android:contentDescription="Salir" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HealthTrack Community v1.0" android:textSize="12sp" android:textColor="?attr/htTextMuted" android:gravity="center" />
+    </LinearLayout>
+</ScrollView>

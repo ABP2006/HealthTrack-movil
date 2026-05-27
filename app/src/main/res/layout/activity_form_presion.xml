@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/htBgMain"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/light_primary"
+            android:background="@drawable/bg_back_btn"
+            android:padding="8dp"
+            android:contentDescription="Regresar"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="20dp" />
+
+        <ImageView
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:src="@drawable/ic_stethoscope"
+            android:tint="@color/light_primary"
+            android:contentDescription="Presion arterial"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Presion arterial"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="?attr/htTextPrimary"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sientate, descansa 5 minutos y luego mide"
+            android:textSize="14sp"
+            android:textColor="?attr/htTextMuted"
+            android:layout_marginBottom="32dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sistolica (numero de arriba)" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etSistolica"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_input"
+            android:inputType="number"
+            android:hint="120"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="?attr/htTextPrimary"
+            android:textColorHint="?attr/htTextMuted"
+            android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Diastolica (numero de abajo)" android:textSize="15sp" android:textColor="?attr/htTextSecondary" android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDiastolica"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_input"
+            android:inputType="number"
+            android:hint="80"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="?attr/htTextPrimary"
+            android:textColorHint="?attr/htTextMuted"
+            android:layout_marginBottom="34dp" />
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Guardar"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_primary" />
+    </LinearLayout>
+</ScrollView>

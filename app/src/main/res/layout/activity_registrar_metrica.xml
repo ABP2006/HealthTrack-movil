@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/htBgMain"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_arrow_back"
+        android:tint="@color/light_primary"
+        android:background="@drawable/bg_back_btn"
+        android:padding="8dp"
+        android:contentDescription="Regresar"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registrar metrica"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="?attr/htTextPrimary"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Elige que dato de salud vas a guardar"
+        android:textSize="14sp"
+        android:textColor="?attr/htTextMuted"
+        android:layout_marginBottom="28dp" />
+
+    <LinearLayout
+        android:id="@+id/cardPresion"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/ic_stethoscope"
+            android:tint="@color/light_primary"
+            android:contentDescription="Presion arterial" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Presion arterial"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/htTextPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sistolica y diastolica en mmHg"
+                android:textSize="12sp"
+                android:textColor="?attr/htTextMuted" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_chevron_right"
+            android:tint="@color/light_primary"
+            android:contentDescription="Abrir" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cardGlucosa"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/ic_droplet"
+            android:tint="@color/light_danger"
+            android:contentDescription="Glucosa" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Glucosa en sangre"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/htTextPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nivel de azucar en mg/dL"
+                android:textSize="12sp"
+                android:textColor="?attr/htTextMuted" />
+        </LinearLayout>
+
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron_right" android:tint="@color/light_primary" android:contentDescription="Abrir" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cardFrecuencia"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/ic_heart_pulse"
+            android:tint="@color/light_chart_red"
+            android:contentDescription="Frecuencia cardiaca" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Frecuencia cardiaca"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/htTextPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ritmo cardiaco en bpm"
+                android:textSize="12sp"
+                android:textColor="?attr/htTextMuted" />
+        </LinearLayout>
+
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron_right" android:tint="@color/light_primary" android:contentDescription="Abrir" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cardPeso"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/ic_weight"
+            android:tint="@color/light_chart_green"
+            android:contentDescription="Peso corporal" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Peso corporal"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/htTextPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Peso en kilogramos"
+                android:textSize="12sp"
+                android:textColor="?attr/htTextMuted" />
+        </LinearLayout>
+
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron_right" android:tint="@color/light_primary" android:contentDescription="Abrir" />
+    </LinearLayout>
+</LinearLayout>

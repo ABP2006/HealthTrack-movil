@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@drawable/bg_card"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvNombreMed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Medicamento"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="?attr/htTextPrimary" />
+
+    <TextView
+        android:id="@+id/tvDetalleMed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Frecuencia · Hora"
+        android:textSize="12sp"
+        android:textColor="?attr/htTextMuted"
+        android:layout_marginTop="2dp" />
+
+</LinearLayout>
